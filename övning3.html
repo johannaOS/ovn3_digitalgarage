@@ -1,17 +1,20 @@
 <!DOCTYPE html>
-<html xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882">
+<html xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882" lang="sv">
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="övning3.css">
+    <title>Parkeringsgarage av SmartParking AB med live-karta.</title>
+    <meta name="description" content="Parking live låter dig se en livebild av parkeringsgaraget så att du direkt ser var bilar står parkerade och var det är ledigt.">
+
 
 <!--[if gte mso 9]><xml>
 <mso:CustomDocumentProperties>
 <mso:xd_Signature msdt:dt="string"></mso:xd_Signature>
-<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor msdt:dt="string">Michael Svensson (L�rare)</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor>
+<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor msdt:dt="string">Michael Svensson (L�rare)</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor>
 <mso:Order msdt:dt="string">34100.0000000000</mso:Order>
 <mso:xd_ProgID msdt:dt="string"></mso:xd_ProgID>
 <mso:_ExtendedDescription msdt:dt="string"></mso:_ExtendedDescription>
-<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author msdt:dt="string">Michael Svensson (L�rare)</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author>
+<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author msdt:dt="string">Michael Svensson (L�rare)</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author>
 <mso:ComplianceAssetId msdt:dt="string"></mso:ComplianceAssetId>
 <mso:TemplateUrl msdt:dt="string"></mso:TemplateUrl>
 <mso:TriggerFlowInfo msdt:dt="string"></mso:TriggerFlowInfo>
@@ -23,39 +26,41 @@
 <mso:lcf76f155ced4ddcb4097134ff3c332f msdt:dt="string"></mso:lcf76f155ced4ddcb4097134ff3c332f>
 </mso:CustomDocumentProperties>
 </xml><![endif]-->
-<title></title></head>
+</head>
 <body>
 
-    <div id="header-section">
-        <div class="logo">SmartParking Live</div>
-        <div class="menu-links">
-            <a href="#karta">Karta</a><a href="#info">Info</a>
-        </div>
-    </div>
+    <header id="header-section">
+        <h1 class="logo">SmartParking Live</h1>
+        <nav class="menu-links">
+            <a href="#karta">Karta</a> <a href="#info">Info</a>
+        </nav>
+    </header>
 
-    <div id="content-area">
+    <main id="content-area">
         
-        <div class="garage-container">
-            <h4>Live-vy: Garageplan A</h4>
+        <section class="garage-container" id="karta">
+            <h2>Live-vy: Garageplan A</h2>
             <p>Klicka på en ruta för att se detaljer.</p>
             
             <div class="floor-layout">
-                <div class="spot">🚗</div>
-                <div class="spot">🚗</div>
-                <div class="spot"></div> <div class="spot">🚗</div>
+                <button class="spot" aria-label="Parkeringsruta 1: upptagen."><span aria-hidden="true">🚗</span></button>
+                <button class="spot" aria-label="Parkeringsruta 2: upptagen."><span aria-hidden="true">🚗</span></button>
+                <button class="spot" aria-label="Parkeringsruta 3: ledig."></button> 
+                <button class="spot" aria-label="Parkeringsruta 4: upptagen."><span aria-hidden="true">🚗</span></button>
             </div>
-        </div>
+        </section>
 
-        <div class="info-sidebar">
-            <h5>Priser och Regler</h5>
-            <p>Standardtaxa: 20kr/h. Orangea streckade linjer visar zongränsen.</p>
-        </div>
+        <section class="info-sidebar" id="info">
+            <h2>Priser och Regler</h2>
+            <p>Standardtaxa: 20kr/h. <br>
+                Orangea streckade linjer visar zongränsen.</p>
+        </section>
 
-    </div>
+    </main>
 
-    <div id="footer-area">
+    <footer id="footer-area">
         <p>© 2026 SmartParking AB</p>
-    </div>
+    </footer>
 
 </body>
 </html>

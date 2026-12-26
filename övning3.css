@@ -36,6 +36,7 @@ body {
     color: #94a3b8;
     text-decoration: none;
     font-weight: bold;
+    padding: 10px;
 }
 
 .menu-links a:hover {
@@ -73,7 +74,7 @@ body {
     border-radius: 8px;
     
     /* LEDTRÅD TILL ELEVERNA: Kontrasten på denna text är alldeles för svag! */
-    color: #475569; 
+    color: #f8fafc; 
     border: 1px solid #334155;
 }
 
@@ -112,3 +113,8 @@ body {
 /* LEDTRÅD TILL ELEVERNA: Här saknas något kritiskt! 
    När man tabbar med tangentbordet syns det inte var man är. 
    De måste lägga till och styla :focus-visible här. */
+
+   .spot:focus-visible {
+    outline: 3px solid #f8fafc;
+    outline-offset: 1px;
+   }
